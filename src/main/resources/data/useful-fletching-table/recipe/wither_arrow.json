@@ -1,0 +1,21 @@
+{
+  "type": "useful-fletching-table:tipping",
+  "arrowItem": "minecraft:arrow",
+  "materialItem": "minecraft:wither_rose",
+  "result": {
+    "id": "minecraft:tipped_arrow",
+    "components": {
+      "minecraft:potion_contents": {
+        "custom_color": 2039583,
+        "custom_name": "wither",
+        "custom_effects": [
+          {
+            "id": "minecraft:wither",
+            "amplifier": 0,
+            "duration": 960
+          }
+        ]
+      }
+    }
+  }
+}

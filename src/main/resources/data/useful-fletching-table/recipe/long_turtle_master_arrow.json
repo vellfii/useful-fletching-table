@@ -1,0 +1,15 @@
+{
+  "type": "useful-fletching-table:tipping",
+  "arrowItem": "minecraft:arrow",
+  "materialItem": "minecraft:turtle_helmet",
+  "modifierItem": "minecraft:redstone",
+  "result": {
+    "id": "minecraft:tipped_arrow",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_turtle_master",
+        "custom_name": "turtle_master"
+      }
+    }
+  }
+}

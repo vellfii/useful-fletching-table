@@ -1,0 +1,14 @@
+{
+  "type": "useful-fletching-table:tipping",
+  "arrowItem": "minecraft:arrow",
+  "materialItem": "minecraft:glistering_melon_slice",
+  "result": {
+    "id": "minecraft:tipped_arrow",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:healing",
+        "custom_name": "healing"
+      }
+    }
+  }
+}

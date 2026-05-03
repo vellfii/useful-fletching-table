@@ -1,0 +1,15 @@
+{
+  "type": "useful-fletching-table:tipping",
+  "arrowItem": "minecraft:arrow",
+  "materialItem": "minecraft:magma_cream",
+  "modifierItem": "minecraft:redstone",
+  "result": {
+    "id": "minecraft:tipped_arrow",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:long_fire_resistance",
+        "custom_name": "fire_resistance"
+      }
+    }
+  }
+}

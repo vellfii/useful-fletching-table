@@ -1,0 +1,14 @@
+{
+  "type": "useful-fletching-table:tipping",
+  "arrowItem": "minecraft:arrow",
+  "materialItem": "minecraft:golden_carrot",
+  "result": {
+    "id": "minecraft:tipped_arrow",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:night_vision",
+        "custom_name": "night_vision"
+      }
+    }
+  }
+}

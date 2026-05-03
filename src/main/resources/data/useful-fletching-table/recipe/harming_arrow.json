@@ -1,0 +1,15 @@
+{
+  "type": "useful-fletching-table:tipping",
+  "arrowItem": "minecraft:arrow",
+  "materialItem": "minecraft:glistering_melon_slice",
+  "modifierItem": "minecraft:fermented_spider_eye",
+  "result": {
+    "id": "minecraft:tipped_arrow",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:harming",
+        "custom_name": "harming"
+      }
+    }
+  }
+}

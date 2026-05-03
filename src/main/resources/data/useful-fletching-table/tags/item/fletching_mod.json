@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:redstone",
+    "minecraft:glowstone_dust",
+    "minecraft:fermented_spider_eye"
+  ]
+}

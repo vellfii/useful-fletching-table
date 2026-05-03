@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "useful-fletching-table",
+	"version": "${version}",
+	"name": "useful-fletching-table",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/useful-fletching-table/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"velli.usefulfletchingtable.UsefulFletchingTable"
+		],
+		"client": [
+			"velli.usefulfletchingtable.client.UsefulFletchingTableClient"
+		],
+		"fabric-datagen": [
+			"velli.datagen.UsefulFletchingTableDataGenerator"
+		]
+	},
+	"mixins": [
+		"useful-fletching-table.mixins.json",
+		{
+			"config": "useful-fletching-table.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,14 @@
+{
+  "type": "useful-fletching-table:tipping",
+  "arrowItem": "minecraft:arrow",
+  "materialItem": "minecraft:pufferfish",
+  "result": {
+    "id": "minecraft:tipped_arrow",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:water_breathing",
+        "custom_name": "water_breathing"
+      }
+    }
+  }
+}
