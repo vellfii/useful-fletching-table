@@ -2,14 +2,14 @@
 	"schemaVersion": 1,
 	"id": "useful-fletching-table",
 	"version": "${version}",
-	"name": "useful-fletching-table",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Actually Useful Fletching Table",
+	"description": "Makes Fletching Tables useful.",
 	"authors": [
-		"Me!"
+		"vellfii"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://modrinth.com/user/vellfii",
+		"sources": "https://github.com/vellfii/useful-fletching-table"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/useful-fletching-table/icon.png",
